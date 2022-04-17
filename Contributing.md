@@ -1,6 +1,8 @@
 # Dev Environment
 
-You should read the [Laravel Sail](https://laravel.com/docs/9.x/sail) documentation first. 
+Ensure you have [Docker](https://docs.docker.com/get-docker/) installed and set up.
+
+Please also read the [Laravel Sail](https://laravel.com/docs/9.x/sail) documentation.
 
 If you're using Windows you will need to run it through **WSL2**, however we highly do not recommend developing on Windows due to the various inconsistencies and performance hits. Linux or MacOS is preferable.
 
