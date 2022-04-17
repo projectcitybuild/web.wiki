@@ -1,4 +1,4 @@
-# Contributing
+# Dev Environment
 
 You should read the [Laravel Sail](https://laravel.com/docs/9.x/sail) documentation first. 
 
