@@ -21,7 +21,7 @@ Once *First time setup* is complete, you only need to run one command to boot up
 
 For front-end development, you'll want to run:
 
-`sail npm watch` to start NPM build. This also starts BrowserSync on `http://localhost:3000`
+`sail npm run watch` to start NPM build. This also starts BrowserSync on `http://localhost:3000`
 
 You can enter the container at any time with `sail shell`
 
