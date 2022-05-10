@@ -50,7 +50,9 @@ After installing, run `stripe listen --forward-to localhost/api/webhooks/stripe`
 ## Account
 
 The default admin account:
+
 User: `admin@pcbmc.co`
+
 Pass: `admin`
 
 If you're prompted for a 2FA code, you can use `0000` in dev
