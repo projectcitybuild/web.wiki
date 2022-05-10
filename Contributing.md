@@ -46,3 +46,11 @@ After installing, run `stripe listen --forward-to localhost/api/webhooks/stripe`
 
 * Run `sail test` to run all unit/integration tests
 * Enter the container with `sail shell` and run `phpstan -c phpstan.neon` to run PHP analysis
+
+## Account
+
+The default admin account:
+User: `admin@pcbmc.co`
+Pass: `admin`
+
+If you're prompted for a 2FA code, you can use `0000` in dev
