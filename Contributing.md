@@ -45,7 +45,7 @@ After installing, run `stripe listen --forward-to localhost/api/webhooks/stripe`
 ## Testing
 
 * Run `sail test` to run all unit/integration tests
-* Enter the container with `sail shell` and run `phpstan -c phpstan.neon` to run PHP analysis
+* Run `sail bin phpstan` to run PHP analysis
 
 ## Account
 
