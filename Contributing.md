@@ -29,6 +29,10 @@ You can enter the container at any time with `sail shell`
 
 If the database schema has changed, remember to run `sail artisan migrate` ensure you always have the latest schema.
 
+### Mail
+
+Access `http://localhost:8025` to view any sent mail
+
 ### S3 Bucket
 
 Backups go to an S3 bucket specified in the `backup` disk. To run this functionality in development, you need to configure a valid bucket.
