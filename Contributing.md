@@ -4,7 +4,7 @@ Ensure you have [Docker](https://docs.docker.com/get-docker/) installed and set 
 
 Please also read the [Laravel Sail](https://laravel.com/docs/9.x/sail) documentation.
 
-If you're using Windows you will need to run it through **WSL2**, however we highly do not recommend developing on Windows due to the various inconsistencies and performance hits. Linux or MacOS is preferable.
+> ⚠️ If you're using Windows you will need to run it through **WSL2**, however we highly do not recommend developing on Windows due to the various inconsistencies and performance hits. Linux or MacOS is preferable.
 
 ## First time setup
 
@@ -42,9 +42,13 @@ Use [stripe-cli](https://stripe.com/docs/stripe-cli) to receive payment webhooks
 
 After installing, run `stripe listen --forward-to localhost/api/webhooks/stripe` to forward webhook events to the correct endpoint. Copy the code you're given into the `STRIPE_WEBHOOK_SECRET` env value.
 
+## Linter
+
+* Run `sail pint` to run the linter. Any issues will be automatically fixed
+
 ## Testing
 
-* Run `sail test` to run all unit/integration tests
+* Run `sail test` to run all unit/integration tests. Append the `--parallel` flag to run tests in parallel
 * Run `sail bin phpstan` to run PHP analysis
 
 ## Account
